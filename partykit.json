@@ -1,0 +1,5 @@
+{
+  "name": "upgun-arena",
+  "main": "party/index.ts",
+  "compatibilityDate": "2026-04-24"
+}

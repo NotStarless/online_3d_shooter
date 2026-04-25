@@ -1,0 +1,31 @@
+{
+  "name": "online-3d-shooter",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "partykit:dev": "partykit dev party/index.ts --port 1999",
+    "partykit:deploy": "partykit deploy party/index.ts",
+    "dev:all": "concurrently \"npm:partykit:dev\" \"npm:dev\""
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.7.7",
+    "@react-three/fiber": "^9.6.0",
+    "next": "^16.2.4",
+    "partykit": "^0.0.115",
+    "partysocket": "^1.1.18",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "three": "^0.184.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "concurrently": "^9.2.1",
+    "typescript": "^6.0.3"
+  }
+}
